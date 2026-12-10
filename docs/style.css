@@ -2,6 +2,9 @@ body {
     background-color: aquamarine;
 }
 
+hr {
+    width: 50%;
+}
 .text-container {
     max-width: 33%;
 }
